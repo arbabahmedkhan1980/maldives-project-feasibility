@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3 -c \"from markitdown import MarkItDown; m = MarkItDown\\(\\); r = m.convert\\(''/Users/arbabkhan/Desktop/new maldives folder /Emboodhoo_Lagoon_Investment_Deck_V3.pptx''\\); print\\(r.text_content[:8000]\\)\")",
+      "Bash(mkdir -p \"/Users/arbabkhan/Desktop/new maldives folder /extracted_media\")",
+      "Bash(node screenshot.mjs http://localhost:3000 hero)",
+      "Bash(node screenshot.mjs http://localhost:3000 hero-v2)",
+      "Bash(node screenshot.mjs http://localhost:3000 hero-v3)",
+      "Bash(node screenshot.mjs http://localhost:3000 hero-v4)",
+      "Bash(node screenshot.mjs http://localhost:3000 hero-v5)",
+      "Bash(node screenshot.mjs http://localhost:3000 hero-v6)",
+      "Bash(find /Users/arbabkhan -path */skills/pptx -type d)",
+      "mcp__PowerPoint__By_Anthropic___create_presentation",
+      "mcp__PowerPoint__By_Anthropic___set_slide_title",
+      "Bash(python3 -c \"from pptx import Presentation; print\\(''python-pptx available''\\)\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Read(//Users/arbabkhan/Desktop/new maldives folder /**)",
+      "Read(//Users/arbabkhan/Desktop/new maldives folder /images/**)",
+      "Read(//Users/arbabkhan/Desktop/new maldives folder /Maldives brochure/**)",
+      "Bash(cp \"images/hero section/1.png\" \"web-presentation/images/hero-1.png\")",
+      "Bash(cp \"images/hero section/2.png\" \"web-presentation/images/hero-2.png\")",
+      "Bash(ls -la \"web-presentation/images/hero\"*)"
+    ]
+  }
+}
